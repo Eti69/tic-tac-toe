@@ -1,0 +1,138 @@
+
+html, body{
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+}
+
+.main-container{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgb(50,50,50);
+
+}
+
+.gameboard{
+   height: 70vmin;
+   width: 70vmin;
+   display: grid;
+   grid-template-rows: repeat(3,1fr); 
+   grid-template-columns: repeat(3,1fr); 
+   gap: calc(90vmin/30);
+   
+}
+
+.square{
+    background-color: rgba(200,200,200,0.4);
+    backdrop-filter: blur(5px);
+    border: 2px solid rgb(230,230, 230);
+    border-radius: 20px;
+    line-height: 1;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 130px;
+    font-family: sans-serif;
+}
+
+
+.start{
+    border: 2px solid rgba(200,200,200,0.9);
+    border-radius: 20px;
+    background-color: rgba(200,200,200,0.3);
+    backdrop-filter: blur(30px);
+
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);  
+}
+.start form{
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 25px;
+
+    padding: 15px;
+   
+   
+
+
+}
+
+
+.start form input{
+    font-size: 20px;
+    padding: 15px;
+    background-color: rgba(50,50,50,0.5);
+    border: none;
+    border-radius: 10px;
+    color: white;
+
+}
+
+
+.start form button{
+    padding: 15px;
+    font-size: 20px;
+    border: none;
+    border-radius: 15px;
+}
+
+
+label{
+    color: white;
+}
+
+
+button{
+    color: white;
+    background-color: rgba(50,50,50,0.6);
+}
+
+
+.end{
+     border: 2px solid rgb(230,230,230);
+
+
+    border-radius: 20px;
+
+    background-color: rgba(200,200,200,0.3);
+    backdrop-filter: blur(30px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);  
+   
+
+
+
+}
+
+
+.end .end-container{
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: white;
+
+}
+
+.end button{
+    border: none;
+
+    padding: 20px;
+    border-radius: 15px;
+    margin: 10px;
+    color: white;
+    font-size: 25px;
+
+
+   
+    
+}
